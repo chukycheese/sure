@@ -101,10 +101,18 @@ tasks.json
 .taskmaster/reports/
 .taskmaster/state.json
 *.mcp.json
-scripts/
 .cursor/mcp.json
 .taskmasterconfig
 .windsurfrules
 .cursor/rules/dev_workflow.mdc
 .cursor/rules/taskmaster.mdc
+
+# Bank export converters: never commit downloaded statements or converted data.
+# (input/, output/ 안의 실제 거래내역 파일은 절대 커밋하지 않는다)
+/scripts/bank_exports/input/**/*
+!/scripts/bank_exports/input/**/
+!/scripts/bank_exports/input/**/.gitkeep
+/scripts/bank_exports/output/**/*
+!/scripts/bank_exports/output/**/
+!/scripts/bank_exports/output/**/.gitkeep
 
